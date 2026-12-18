@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "serena": {
+      "command": "serena",
+      "args": [
+        "start-mcp-server",
+        "--context",
+        "ide",
+        "--project",
+        ".",
+        "--open-web-dashboard",
+        "false",
+        "--agent-interface",
+        "tools"
+      ],
+      "directTools": false,
+      "disabled": false
+    },
+    "codegraph": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@colbymchenry/codegraph@1.6.5",
+        "serve",
+        "--mcp",
+        "--no-telemetry"
+      ],
+      "directTools": false,
+      "disabled": false
+    }
+  }
+}

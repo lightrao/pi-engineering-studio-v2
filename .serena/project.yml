@@ -1,0 +1,4 @@
+# Give each copy a unique name and select the languages used in workspace/.
+project_name: "pi-engineering-studio-v2"
+language_servers: [bash]
+ignore_all_files_in_gitignore: true

@@ -1,0 +1,7 @@
+{
+  "disableDefaultAgents": true,
+  "fallbackSubagent": "none",
+  "packageAgents": false,
+  "maxSubagentDepth": 1,
+  "strictAgentFiles": true
+}

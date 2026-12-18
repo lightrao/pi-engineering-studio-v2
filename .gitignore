@@ -1,0 +1,16 @@
+# Pi 自动安装的项目依赖；保留 .pi/settings.json
+/.pi/npm/
+
+# 仅供本机使用的 Agent 记忆
+/.pi/agent-memory-local/
+
+# macOS 目录元数据
+.DS_Store
+
+# Local credentials, indexes and test material
+.env
+.env.*
+!.env.example
+.codegraph/
+node_modules/
+/.release-test/
