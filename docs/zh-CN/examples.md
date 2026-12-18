@@ -16,6 +16,8 @@
 
 应看到 Worker 完成、两个新文件。读完代码后自己再运行 `node --test workspace/counter.test.mjs`。
 
+也要检查测试本身。用 `node:test` 和 `node:assert/strict`，例如 `score(['+', '-'])` 应等于 `0`，`assert.throws(() => score(['?']))` 验证未知动作。如果测试要求 `'+'` 抛错，该修的是测试，不是产品。
+
 **3 · 独立验证**
 
 > 请 Evaluator 检查变更，包括新增文件。独立验证零下限、重置和未知动作。不要改实现或测试。给出命令、观察和未覆盖项。

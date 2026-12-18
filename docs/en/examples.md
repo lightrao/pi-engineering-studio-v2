@@ -16,6 +16,8 @@ Expect the heading `# Workspace` and no counter in a fresh copy. Stop if a produ
 
 Expect a completed Worker run and two new files. Read them, then repeat `node --test workspace/counter.test.mjs` yourself.
 
+Check the tests themselves: use `node:test` and `node:assert/strict`. For example, `score(['+', '-'])` must equal `0`, and `assert.throws(() => score(['?']))` exercises an unknown action. If the test expects `'+'` to throw, fix the test, not the product.
+
 **3 · Verify independently**
 
 > Ask Evaluator to review the diff including new files and run an independent check of the zero floor, reset and unknown actions. Don't modify the implementation or tests. Give the command, observation and any gap.

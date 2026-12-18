@@ -4,6 +4,7 @@
 
 | Symptom | First check |
 |---|---|
+| Local model times out | Check the configured port and run `ollama list` on the server. Make sure the model is installed, then try a short request before delegating. Check available memory and the context limit. |
 | Template returns 404 | Sign in with an account that has access. Use your copy's URL after creation. |
 | Pi or Node not found | Check [PATH and versions](environment.md). For npm connection resets, check the registry and retry without disabling TLS verification. |
 | No `Agent` tool or missing roles | Start Pi from the root, check project trust and `pi list`. Check `/agents` for the project source. Personal roles can also appear. Restart after edits. |

@@ -18,3 +18,5 @@ pi --version
 ```
 
 新终端需重新设置 PATH。首次安装需要联网。默认员工使用 `/login openrouter` 或环境变量 `OPENROUTER_API_KEY` 认证。不要把密钥写入仓库。也可以[更换模型](customization.md)。发送代码前先了解服务费用及数据处理方式。[Pi 服务商指南](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md)。
+
+真实凭据交给 Pi 登录机制或密钥管理器，不要放进提示词、Git 或产品的 .env 文件。使用默认服务前先看[实时模型价格](https://openrouter.ai/models)，每名员工可能发出多次请求。本地模型消耗本机资源，不需要 OpenRouter。

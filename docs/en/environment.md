@@ -18,3 +18,5 @@ pi --version
 ```
 
 Repeat the PATH step in a new terminal. First installation needs network access. Use `/login openrouter` or the `OPENROUTER_API_KEY` environment variable for the default roles. Never put the key in the repository. You can [use another model](customization.md). Check provider fees and data handling before sending code. [Pi provider guide](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
+
+Store real credentials via Pi login or a secret manager, not in a prompt, Git, or the product's .env file. Before using the default provider, check [live model prices](https://openrouter.ai/models); each child can make multiple requests. A local model uses your machine's resources and doesn't need OpenRouter.
