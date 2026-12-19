@@ -27,7 +27,7 @@ flowchart TD
    ```
 
 2. 准备 Git、Node.js **22.19+**、npm 和 Pi。还没安装 Pi 时可用参考命令 `npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.10.0`。[安装方式与两层环境](docs/zh-CN/environment.md)。
-3. 先看[项目设置](.pi/settings.json)、[员工定义](.pi/agents/)、[服务命令](.pi/mcp-adapter.json)和[安全边界](docs/zh-CN/tools.md)。运行 `node scripts/validate.mjs`，再运行 `pi`。只信任审查过的代码。首次信任项目后 Pi 会安装声明的 Subagents 包。模板不包含作者的用户环境。首次任务无需 Web 或 MCP；要复现完整环境，见[用户级扩展](docs/zh-CN/tools.md)。
+3. 先看[项目设置](.pi/settings.json)、[员工定义](.pi/agents/)、[服务命令](.pi/mcp-adapter.json)和[安全边界](docs/zh-CN/tools.md)。首次启动运行 `node scripts/init.mjs && node scripts/validate.mjs && pi`。初始化脚本会用根目录名替换 Serena 的模板名，保留自定义名称。以后直接运行 `pi`。只信任审查过的代码。首次信任项目后 Pi 会安装声明的 Subagents 包。模板不包含作者的用户环境。首次任务无需 Web 或 MCP；要复现完整环境，见[用户级扩展](docs/zh-CN/tools.md)。
 4. 用 `/login` 和 `/model` 选择支持工具调用的主模型。**还要用 `/agents` 单独核对三名员工。** 默认型号 `openrouter/deepseek/deepseek-v4.1-flash-1214` 不在 Pi 1.10.0 内置离线目录中。指定型号无法解析时可能匹配其他服务商或回退至主模型。若希望换服务商，请先[修改三个 `model:` 字段](docs/zh-CN/customization.md)，重启 Pi 后再委派。
 5. 在 Pi 中发送：
 

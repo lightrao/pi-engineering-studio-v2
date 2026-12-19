@@ -21,7 +21,7 @@ Both commands install at user scope. Web works without the adapter. Check `pi li
 
 Restart Pi and ask Scout to list visible Web tools in a fresh session. Dynamic activation may initially show only `web_enable`. If network use is authorized, ask it to fetch a public page with a Web tool and verify the title and tool result.
 
-- **Serena:** install [Serena 2.1.0](https://github.com/oraios/serena/tree/v2.1.0) and check `serena --version`. In [project.yml](../../.serena/project.yml), choose a unique project name and replace `bash` with the language servers for your product. They may download dependencies. Start with `mcp__serena__search_for_pattern` on `workspace/README.md`; text search doesn't prove symbol support.
+- **Serena:** install [Serena 2.1.0](https://github.com/oraios/serena/tree/v2.1.0) and check `serena --version`. [First launch](getting-started.md) uses the root folder name for Serena. If two copies share that name, give one a unique name in [project.yml](../../.serena/project.yml). Replace `bash` with the language servers for your product. They may download dependencies. Start with `mcp__serena__search_for_pattern` on `workspace/README.md`; text search doesn't prove symbol support.
 - **CodeGraph:** after reviewing the [1.6.5 CLI](https://github.com/colbymchenry/codegraph/tree/v1.6.5), run `(cd workspace && npx -y @colbymchenry/codegraph@1.6.5 init --local-only)` only on code you intend to index. Ask `mcp__codegraph__codegraph_explore` about a known function and pass the absolute path to `workspace/` as `projectPath`. Verify file and line.
 
 ## Verify services in a new copy

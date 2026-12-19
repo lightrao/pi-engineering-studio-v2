@@ -21,7 +21,7 @@ pi install npm:pi-web-access@0.49.0
 
 重启 Pi，请 Scout 在新会话中只列出可见的 Web 工具。动态模式可能先只显示 `web_enable`。要验证调用，在允许联网后让它用 Web 工具读取一个公开页面，核对返回的标题和工具记录。
 
-- **Serena：** 安装 [Serena 2.1.0](https://github.com/oraios/serena/tree/v2.1.0)，检查 `serena --version`。在 [project.yml](../../.serena/project.yml) 中设置唯一项目名，将 `bash` 换成产品所需语言服务器。语言服务可能下载依赖。先用 `mcp__serena__search_for_pattern` 搜索 `workspace/README.md`；文本搜索不代表语义分析正常。
+- **Serena：** 安装 [Serena 2.1.0](https://github.com/oraios/serena/tree/v2.1.0)，检查 `serena --version`。[首次启动](getting-started.md)时默认使用根目录名。若多个副本的目录同名，请在 [project.yml](../../.serena/project.yml) 中另取唯一名称。将 `bash` 换成产品所需语言服务器。语言服务可能下载依赖。先用 `mcp__serena__search_for_pattern` 搜索 `workspace/README.md`；文本搜索不代表语义分析正常。
 - **CodeGraph：** 核对 [1.6.5 CLI](https://github.com/colbymchenry/codegraph/tree/v1.6.5) 后，仅对想索引的产品代码执行 `(cd workspace && npx -y @colbymchenry/codegraph@1.6.5 init --local-only)`。让 `mcp__codegraph__codegraph_explore` 查询已知函数，把 `workspace/` 的绝对路径作为 `projectPath`，核对文件和行号。
 
 ## 在新副本中验证服务
