@@ -26,9 +26,9 @@ flowchart TD
    cd MyStudio
    ```
 
-2. 准备 Git、Node.js **22.19+**、npm 和 Pi。还没安装 Pi 时可用参考命令 `npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.10.0`。[其他安装方式](docs/zh-CN/environment.md)。
-3. 先看[项目设置](.pi/settings.json)、[员工定义](.pi/agents/)、[服务命令](.pi/mcp-adapter.json)和[安全边界](docs/zh-CN/tools.md)。运行 `node scripts/validate.mjs`，再运行 `pi`。只信任审查过的代码。首次信任项目后 Pi 会安装声明的 Subagents 包。第一个任务不需要 MCP 或 Web 扩展。
-4. 用 `/login` 和 `/model` 选择支持工具调用的主模型。**还要用 `/agents` 单独核对三名员工。** 默认型号 `openrouter/deepseek/deepseek-v4.1-flash-1214` 不在 Pi 1.10.0 内置离线目录中。如果不可用或希望换服务商，请先[修改三个 `model:` 字段](docs/zh-CN/customization.md)，重启 Pi 后再委派。
+2. 准备 Git、Node.js **22.19+**、npm 和 Pi。还没安装 Pi 时可用参考命令 `npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.10.0`。[安装方式与两层环境](docs/zh-CN/environment.md)。
+3. 先看[项目设置](.pi/settings.json)、[员工定义](.pi/agents/)、[服务命令](.pi/mcp-adapter.json)和[安全边界](docs/zh-CN/tools.md)。运行 `node scripts/validate.mjs`，再运行 `pi`。只信任审查过的代码。首次信任项目后 Pi 会安装声明的 Subagents 包。模板不包含作者的用户环境。首次任务无需 Web 或 MCP；要复现完整环境，见[用户级扩展](docs/zh-CN/tools.md)。
+4. 用 `/login` 和 `/model` 选择支持工具调用的主模型。**还要用 `/agents` 单独核对三名员工。** 默认型号 `openrouter/deepseek/deepseek-v4.1-flash-1214` 不在 Pi 1.10.0 内置离线目录中。指定型号无法解析时可能匹配其他服务商或回退至主模型。若希望换服务商，请先[修改三个 `model:` 字段](docs/zh-CN/customization.md)，重启 Pi 后再委派。
 5. 在 Pi 中发送：
 
    > Sophia，请用 Agent 给 scout 分配前台只读任务：读取 workspace/README.md，原样返回第一个标题。不要写文件、联网或继续委派。等待 Scout 完成后汇报。如委派失败，报告错误，不要代做。

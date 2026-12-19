@@ -3,15 +3,10 @@ description: Worker
 model: openrouter/deepseek/deepseek-v4.1-flash-1214
 prompt_mode: replace
 inherit_context: false
-extensions: [pi-mcp-adapter, builtin:codemode, builtin:tool-search, pi-web-access]
-tools:
-  - "*"
-  - ext:builtin:codemode
-  - ext:builtin:tool-search
-  - ext:pi-web-access
-  - mcp__serena__*
-  - mcp__codegraph__*
-disallowed_tools: "mcp, notion_*, mcp__notion*"
+extensions: true
+tools: "*"
 ---
 
 Worker
+
+遇到 `Skill tool` 指令时，用 `read` 读取目标技能的 `SKILL.md` 并按其执行。找不到时明确说明。

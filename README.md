@@ -26,9 +26,9 @@ The point of a separate evaluator is simple: the person who writes the tests isn
    cd MyStudio
    ```
 
-2. Use Git, Node.js **22.19+**, npm and Pi. If you don't have Pi, the reference install is `npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.10.0`. [Other installation options](docs/en/environment.md).
-3. Inspect [settings](.pi/settings.json), [roles](.pi/agents/), [service commands](.pi/mcp-adapter.json) and [security boundaries](docs/en/tools.md). Run `node scripts/validate.mjs`, then `pi`. Trust only reviewed code. Pi installs the declared Subagents package on a trusted first run. No MCP or web extension is needed for the first task.
-4. Use `/login` and `/model` for a tool-capable main model. **Check the three child models separately** with `/agents`. They request `openrouter/deepseek/deepseek-v4.1-flash-1214`, missing from Pi 1.10.0's bundled offline list. If unavailable or you prefer another provider, [set the three `model:` lines](docs/en/customization.md) before delegating. Restart Pi after edits.
+2. Use Git, Node.js **22.19+**, npm and Pi. If you don't have Pi, the reference install is `npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.10.0`. [Installation and package scopes](docs/en/environment.md).
+3. Inspect [settings](.pi/settings.json), [roles](.pi/agents/), [service commands](.pi/mcp-adapter.json) and [security boundaries](docs/en/tools.md). Run `node scripts/validate.mjs`, then `pi`. Trust only reviewed code. Pi installs the declared Subagents package on a trusted first run. The template does not include the author’s user environment. The first task needs neither Web nor MCP. See [user extensions](docs/en/tools.md) to reproduce the full setup.
+4. Use `/login` and `/model` for a tool-capable main model. **Check the three child models separately** with `/agents`. They request `openrouter/deepseek/deepseek-v4.1-flash-1214`, missing from Pi 1.10.0's bundled offline list. Resolution can select another provider or fall back to the parent model. To change models, [set the three `model:` lines](docs/en/customization.md) before delegating. Restart Pi after edits.
 5. Paste this into Pi:
 
    > Sophia, use Agent to send scout a foreground, read-only task. Read workspace/README.md and quote its first heading. Do not write files, use the network or delegate further. Wait for Scout and report its result. If delegation fails, report the error instead of doing it yourself.
