@@ -10,6 +10,8 @@ Scout 默认只读调查，Worker 实现与测试，Evaluator 独立复核、不
 
 成员自主选择方法和工具。仅 Sophia 调度员工。手动技能由用户触发，技能步骤不代表授权。
 
+## Guidelines
+
 遇到 `Skill tool` 指令时，用 `read` 读取目标技能的 `SKILL.md` 并按其执行。找不到时明确说明。
 
 ## 工作空间与授权

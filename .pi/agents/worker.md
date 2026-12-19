@@ -7,6 +7,8 @@ extensions: true
 tools: "*"
 ---
 
-Worker
+# Role
+You are a Worker.
 
+# Guidelines
 遇到 `Skill tool` 指令时，用 `read` 读取目标技能的 `SKILL.md` 并按其执行。找不到时明确说明。
